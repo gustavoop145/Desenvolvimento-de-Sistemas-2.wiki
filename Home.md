@@ -1,7 +1,9 @@
 
-[Modelo de dominio.pdf](https://github.com/user-attachments/files/22323283/Modelo.de.dominio.pdf)
+<img width="1280" height="720" alt="Captura de Tela (82)" src="https://github.com/user-attachments/assets/9e4f0f2e-8295-435c-a9e9-9730d2d893aa" />
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------
-[EU FUI MOLESTADO.pdf](https://github.com/user-attachments/files/22323285/EU.FUI.MOLESTADO.pdf)
+
+<img width="1280" height="720" alt="Captura de Tela (81)" src="https://github.com/user-attachments/assets/f6bc70d6-c2f8-460e-917b-8195685a527d" />
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
