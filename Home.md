@@ -10,6 +10,9 @@ Texto: “Onde você quer retirar seu carro ?”
 
 Objetivo: permitir que o usuário informe a localização para retirada do carro, além de dar acesso rápido a opções de navegação (menu) e ao call-to-action principal (aluguel imediato).
 
+
+
+
 Seção principal com imagem do carro
 
 Foto de um carro (aparência moderna, remete a confiança e qualidade).
@@ -20,11 +23,20 @@ Repetição da palavra “CONTRATE” em diferentes tons de cor, criando efeito 
 
 Objetivo: chamar atenção visualmente, transmitir a mensagem principal da marca/serviço (aluguel de carros para viagens), e estimular a ação de contratar.
 
+
+
+
+
 Chamada de ação lateral
 
 Texto: “FAÇA SUA RESERVA AGORA MESMO !”
 
 Objetivo: reforçar urgência e incentivar o usuário a agir de imediato, sem deixar para depois.
+
+
+
+
+
 
 Ofertas e descontos
 
@@ -61,6 +73,10 @@ Botão “Voltar” (canto superior esquerdo)
 Permite ao usuário retornar à página anterior.
 Objetivo: melhorar a navegação e usabilidade, evitando frustração caso o usuário tenha clicado no botão de aluguel por engano.
 
+
+
+
+
 Título e subtítulo do formulário
 
 Texto: “ALUGUE AGORA!”
@@ -68,25 +84,47 @@ Texto: “ALUGUE AGORA!”
 Instrução: “Preencha o formulário com as informações necessárias”.
 Objetivo: reforçar a chamada para ação e guiar o usuário no processo de preenchimento.
 
+
+
+
+
 Campo: Nome Completo
 
 Input de texto.
 Objetivo: coletar dados básicos de identificação do cliente.
+
+
+
+
+
 
 Campo: Local de retirada do carro
 
 Dropdown (menu suspenso), exemplo: São Paulo.
 Objetivo: permitir que o cliente escolha a cidade/local onde irá buscar o veículo.
 
+
+
+
 Campo: Preferências do veículo
 
 Caixa de texto para especificar requisitos: “ar condicionado, porta malas grande...”.
 Objetivo: personalizar a locação conforme as necessidades do usuário.
 
+
+
+
+
+
 Checkbox de aceite dos termos
 
 Texto: “I accept the terms” + link “Read our T&Cs”.
 Objetivo: garantir consentimento legal, validando que o cliente leu e aceitou os termos e condições.
+
+
+
+
+
 
 Botão de envio
 
@@ -116,10 +154,20 @@ Botão “Voltar” (canto superior esquerdo)
 Permite retornar para a tela anterior (provavelmente o formulário).
 Objetivo: manter a navegação simples e dar controle ao usuário.
 
+
+
+
+
+
 Título da página
 
 Texto: “CATÁLOGO DE CARROS DISPONÍVEIS”.
 Objetivo: indicar claramente ao usuário em que etapa do processo ele está (consulta das opções de veículos).
+
+
+
+
+
 
 Grade de carros (6 espaços reservados)
 
