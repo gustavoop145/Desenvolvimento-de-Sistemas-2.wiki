@@ -1,3 +1,10 @@
+
+[Modelo de dominio.pdf](https://github.com/user-attachments/files/22323283/Modelo.de.dominio.pdf)
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+[EU FUI MOLESTADO.pdf](https://github.com/user-attachments/files/22323285/EU.FUI.MOLESTADO.pdf)
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
 <img width="1280" height="720" alt="Pagina_inicial" src="https://github.com/user-attachments/assets/d03f00ac-7709-4e58-8468-844de00146cf" />
 
 PRINCIPAIS ELEMENTOS
