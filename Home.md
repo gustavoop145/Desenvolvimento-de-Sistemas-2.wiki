@@ -1,6 +1,6 @@
 <img width="1280" height="720" alt="Pagina_inicial" src="https://github.com/user-attachments/assets/d03f00ac-7709-4e58-8468-844de00146cf" />
 
-Principais elementos
+PRINCIPAIS ELEMENTOS
 
 Barra superior de busca
 
@@ -13,7 +13,7 @@ Objetivo: permitir que o usuário informe a localização para retirada do carro
 
 
 
-Seção principal com imagem do carro
+ -> Seção principal com imagem do carro
 
 Foto de um carro (aparência moderna, remete a confiança e qualidade).
 
@@ -27,7 +27,7 @@ Objetivo: chamar atenção visualmente, transmitir a mensagem principal da marca
 
 
 
-Chamada de ação lateral
+ -> Chamada de ação lateral
 
 Texto: “FAÇA SUA RESERVA AGORA MESMO !”
 
@@ -38,7 +38,7 @@ Objetivo: reforçar urgência e incentivar o usuário a agir de imediato, sem de
 
 
 
-Ofertas e descontos
+ -> Ofertas e descontos
 
 Três caixas destacando promoções:
 
@@ -66,9 +66,9 @@ Ofertas e descontos → para estimular o aluguel por períodos maiores e gerar m
 
 <img width="1280" height="720" alt="Formulario" src="https://github.com/user-attachments/assets/31bebf70-be99-40dd-9ef2-312301b4488a" />
 
-Principais elementos
+PRINCIPAIS ELEMENTOS
 
-Botão “Voltar” (canto superior esquerdo)
+ -> Botão “Voltar” (canto superior esquerdo)
 
 Permite ao usuário retornar à página anterior.
 Objetivo: melhorar a navegação e usabilidade, evitando frustração caso o usuário tenha clicado no botão de aluguel por engano.
@@ -77,7 +77,7 @@ Objetivo: melhorar a navegação e usabilidade, evitando frustração caso o usu
 
 
 
-Título e subtítulo do formulário
+ -> Título e subtítulo do formulário
 
 Texto: “ALUGUE AGORA!”
 
@@ -88,7 +88,7 @@ Objetivo: reforçar a chamada para ação e guiar o usuário no processo de pree
 
 
 
-Campo: Nome Completo
+ -> Campo: Nome Completo
 
 Input de texto.
 Objetivo: coletar dados básicos de identificação do cliente.
@@ -98,7 +98,7 @@ Objetivo: coletar dados básicos de identificação do cliente.
 
 
 
-Campo: Local de retirada do carro
+ -> Campo: Local de retirada do carro
 
 Dropdown (menu suspenso), exemplo: São Paulo.
 Objetivo: permitir que o cliente escolha a cidade/local onde irá buscar o veículo.
@@ -106,7 +106,7 @@ Objetivo: permitir que o cliente escolha a cidade/local onde irá buscar o veíc
 
 
 
-Campo: Preferências do veículo
+ -> Campo: Preferências do veículo
 
 Caixa de texto para especificar requisitos: “ar condicionado, porta malas grande...”.
 Objetivo: personalizar a locação conforme as necessidades do usuário.
@@ -116,7 +116,7 @@ Objetivo: personalizar a locação conforme as necessidades do usuário.
 
 
 
-Checkbox de aceite dos termos
+ -> Checkbox de aceite dos termos
 
 Texto: “I accept the terms” + link “Read our T&Cs”.
 Objetivo: garantir consentimento legal, validando que o cliente leu e aceitou os termos e condições.
@@ -126,7 +126,7 @@ Objetivo: garantir consentimento legal, validando que o cliente leu e aceitou os
 
 
 
-Botão de envio
+ -> Botão de envio
 
 Texto: “CLIQUE AQUI E ACHE SEU CARRO IDEAL”.
 Objetivo: submeter o formulário, iniciando a busca ou reserva do veículo.
@@ -147,9 +147,9 @@ Facilita a navegação com botão de voltar.
 
 <img width="1280" height="720" alt="Catalogo_de_carros" src="https://github.com/user-attachments/assets/70473a63-f677-46ef-a71a-5ce605513265" />
 
-Principais elementos
+PRINCIPAIS ELEMENTOS
 
-Botão “Voltar” (canto superior esquerdo)
+ -> Botão “Voltar” (canto superior esquerdo)
 
 Permite retornar para a tela anterior (provavelmente o formulário).
 Objetivo: manter a navegação simples e dar controle ao usuário.
@@ -159,7 +159,7 @@ Objetivo: manter a navegação simples e dar controle ao usuário.
 
 
 
-Título da página
+ -> Título da página
 
 Texto: “CATÁLOGO DE CARROS DISPONÍVEIS”.
 Objetivo: indicar claramente ao usuário em que etapa do processo ele está (consulta das opções de veículos).
@@ -169,7 +169,7 @@ Objetivo: indicar claramente ao usuário em que etapa do processo ele está (con
 
 
 
-Grade de carros (6 espaços reservados)
+ -> Grade de carros (6 espaços reservados)
 
 São blocos cinzas que representam onde ficariam as imagens e informações dos veículos (placeholders).
 
@@ -198,5 +198,5 @@ A estrutura em grade (grid 3x2) facilita a comparação rápida.
 
 
 
-
+LINK INTERATIVO DO PROTÓTIPO:
 https://www.figma.com/proto/yFTJfpIb35X3dMKRHqku4K/P%C3%A1gina-inicial?node-id=2020-29&t=EVKdQHqHUzLyo398-1&starting-point-node-id=2020%3A29&scaling=contain&content-scaling=fixed
