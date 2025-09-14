@@ -1,9 +1,11 @@
 
-<img width="1280" height="720" alt="Captura de Tela (82)" src="https://github.com/user-attachments/assets/9e4f0f2e-8295-435c-a9e9-9730d2d893aa" />
+<img width="462" height="643" alt="Captura de Tela (81)" src="https://github.com/user-attachments/assets/33a5f139-9cbe-41aa-bd7f-248754a56f31" />
+
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-<img width="1280" height="720" alt="Captura de Tela (81)" src="https://github.com/user-attachments/assets/f6bc70d6-c2f8-460e-917b-8195685a527d" />
+
+<img width="1280" height="720" alt="Captura de Tela (82)" src="https://github.com/user-attachments/assets/9aed82fa-3075-4e70-97e0-b255a74dbbb0" />
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
