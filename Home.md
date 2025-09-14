@@ -194,3 +194,9 @@ O usuário já informou os dados (formulário).
 Agora pode visualizar os carros disponíveis de acordo com suas preferências.
 
 A estrutura em grade (grid 3x2) facilita a comparação rápida.
+
+
+
+
+
+https://www.figma.com/proto/yFTJfpIb35X3dMKRHqku4K/P%C3%A1gina-inicial?node-id=2020-29&t=EVKdQHqHUzLyo398-1&starting-point-node-id=2020%3A29&scaling=contain&content-scaling=fixed
