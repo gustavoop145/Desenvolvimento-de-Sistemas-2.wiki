@@ -3,14 +3,20 @@ O sistema de aluguel de carros visa automatizar o processo de locação, permiti
 que clientes façam reservas online e que a locadora gerencie veículos, contratos e 
 pagamentos. Ele resolve problemas de controle manual, reduz erros e aumenta a 
 eficiência. 
+
 2. Stakeholders 
+
 ● Clientes: Pessoas físicas ou jurídicas que realizam a reserva e locação. 
+
 ● Funcionários: Operadores do sistema, responsáveis por cadastros, reservas 
 e controle de frota. 
+
 ● Administradores: Gestores que monitoram indicadores, relatórios 
 financeiros e permissões de acesso. 
+
 ● Envolvidos Indiretos: Seguradoras, equipe de manutenção e setor 
 financeiro. 
+
 3. Requisitos Funcionais (RF) 
 O sistema deve permitir: 
 ● RF01 – Cadastro, edição, consulta e exclusão de clientes. 
