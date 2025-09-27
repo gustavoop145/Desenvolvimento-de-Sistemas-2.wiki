@@ -19,6 +19,7 @@ financeiro.
 
 3. Requisitos Funcionais (RF) 
 O sistema deve permitir: 
+
 ● RF01 – Cadastro, edição, consulta e exclusão de clientes. 
 
 ● RF02 – Cadastro, edição, consulta e exclusão de veículos (placa, modelo, 
