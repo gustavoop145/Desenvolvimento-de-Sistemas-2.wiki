@@ -17,31 +17,49 @@ O sistema deve permitir:
 
 ● RF02 – Cadastro, edição, consulta e exclusão de veículos (placa, modelo, 
 categoria, quilometragem, status). 
+
 ● RF03 – Criar, alterar, cancelar e consultar reservas de veículos. 
-● RF04 – Consulta de disponibilidade da frota em tempo real. 
+
+● RF04 – Consulta de disponibilidade da frota em tempo real.
+ 
 ● RF05 – Registro e controle de pagamentos (forma, valor e status). 
+
 ● RF06 – Emissão e armazenamento de contratos de locação. 
+
 ● RF07 – Cadastro e controle de funcionários com login e permissões. 
+
 ● RF08 – Cadastro e gerenciamento de administradores, relatórios e 
 indicadores financeiros. 
+
 ● RF09 – Registro de manutenções e inspeções que afetam a disponibilidade 
 dos veículos. 
+
 ● RF10 – Inclusão opcional de acessórios e seguros nas reservas. 
+
 ● RF11 – Consulta de histórico de locações e contratos pelos clientes. 
+
 ● RF12 – Geração de relatórios de reservas, pagamentos e utilização da frota. 
+
 4. Requisitos Não Funcionais (RNF) 
+
 ● RNF01 – Usabilidade: Interface intuitiva e responsiva, funcionando bem em 
 computadores e celulares. 
+
 ● RNF02 – Disponibilidade: Acesso 24 horas, 7 dias por semana, para 
 reservas a qualquer momento. 
+
 ● RNF03 – Segurança: Criptografia de dados pessoais, contratos e 
 informações financeiras. 
+
 ● RNF04 – Desempenho: Resposta de consultas, reservas e pagamentos em 
 até 3 segundos. 
+
 ● RNF05 – Escalabilidade: Capacidade de crescer conforme aumenta a 
 quantidade de usuários e veículos. 
+
 ● RNF06 – Portabilidade: Compatível com os principais navegadores 
 (Chrome, Edge, Firefox). 
+
 ● RNF07 – Manutenibilidade: Estrutura modular para facilitar atualizações.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
