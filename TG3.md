@@ -1,4 +1,4 @@
-1. Contexto 
+1. Contexto:
 O sistema de aluguel de carros visa automatizar o processo de locação, permitindo 
 que clientes façam reservas online e que a locadora gerencie veículos, contratos e 
 pagamentos. Ele resolve problemas de controle manual, reduz erros e aumenta a 
@@ -14,6 +14,7 @@ financeiro.
 3. Requisitos Funcionais (RF) 
 O sistema deve permitir: 
 ● RF01 – Cadastro, edição, consulta e exclusão de clientes. 
+
 ● RF02 – Cadastro, edição, consulta e exclusão de veículos (placa, modelo, 
 categoria, quilometragem, status). 
 ● RF03 – Criar, alterar, cancelar e consultar reservas de veículos. 
